@@ -1,3 +1,16 @@
+# Blazor Portfolio
+
+A Blazor WebAssembly portfolio based on a customizable template, with a GitHub Pages publishing workflow.
+
+Open the solution to inspect the application. The Pages workflow documents the deployment process.
+
+## Start here
+
+- [MyPortfolio.sln](MyPortfolio.sln)
+- [src/BlazorApp/BlazorApp.csproj](src/BlazorApp/BlazorApp.csproj)
+- [.github/workflows/publish-gh-pages.yml](.github/workflows/publish-gh-pages.yml)
+
+
 In this "choose your own adventure" template portfolio, we have a [Blazor](https://dotnet.microsoft.com/apps/aspnet/web-apps/blazor?WT.mc_id=dotnet-82024-juyoo) based web application ready for you to easily customize and deploy using only your web browser.  
 
 ![Blazor WebAssembly profile web application](./images/blazorwasm-portfolio-site.gif "Blazor WebAssembly profile web application")
@@ -369,3 +382,7 @@ In your Codespaces, your portfolio application should be running and will reload
 ## 🔎 Found an issue or have an idea for improvement?
 
 Help us make this template repository better by [letting us know and opening an issue!](/../../issues/new).
+
+## License
+
+See the [repository license](LICENSE).
